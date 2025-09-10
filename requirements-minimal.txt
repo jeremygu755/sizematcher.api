@@ -1,0 +1,18 @@
+# Minimal Lambda-compatible requirements
+# Only essential dependencies without native extensions
+
+# AWS SDK - essential for Lambda
+boto3==1.34.0
+botocore==1.34.0
+
+# Date utilities
+python-dateutil==2.9.0.post0
+
+# JSON utilities
+jmespath==1.0.1
+
+# HTTP utilities
+urllib3==2.0.7
+
+# Six compatibility library
+six==1.17.0

@@ -1,0 +1,16 @@
+# Example terraform.tfvars file
+# Copy this to terraform.tfvars and modify as needed
+
+aws_region = "us-east-1"
+project_name = "sizematcher"
+environment = "dev"
+lambda_function_name = "sizematcher-api-handler"
+lambda_timeout = 30
+lambda_memory_size = 256
+lambda_runtime = "python3.9"
+log_retention_days = 14
+
+# API Gateway Rate Limiting
+api_rate_limit = 10000
+api_rate_limit_per_second = 100
+api_burst_limit = 200
